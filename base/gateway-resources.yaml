@@ -7,16 +7,16 @@ metadata:
 spec:
   provider:
     type: Kubernetes
-    kubernetes:
-      envoyDeployment:
-        pod:
-          hostNetwork: true
-      envoyService:
-        type: ClusterIP 
 #    kubernetes:
+#      envoyDeployment:
+#        pod:
+#          hostNetwork: true
 #      envoyService:
-#        type: NodePort
-#        externalTrafficPolicy: Cluster
+#        type: ClusterIP 
+    kubernetes:
+      envoyService:
+        type: NodePort
+        externalTrafficPolicy: Cluster
 ---
 apiVersion: gateway.networking.k8s.io/v1
 kind: GatewayClass
