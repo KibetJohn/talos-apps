@@ -1,22 +1,16 @@
----
-apiVersion: gateway.envoyproxy.io/v1alpha1
-kind: EnvoyProxy
-metadata:
-  name: proxy-config
-  namespace: envoy-gateway-system
-spec:
-  provider:
-    type: Kubernetes
+#---
+#apiVersion: gateway.envoyproxy.io/v1alpha1
+#kind: EnvoyProxy
+#metadata:
+#  name: proxy-config
+#  namespace: envoy-gateway-system
+#spec:
+#  provider:
+#    type: Kubernetes
 #    kubernetes:
-#      envoyDeployment:
-#        pod:
-#          hostNetwork: true
 #      envoyService:
-#        type: ClusterIP 
-    kubernetes:
-      envoyService:
-        type: NodePort
-        externalTrafficPolicy: Cluster
+#        type: NodePort
+#        externalTrafficPolicy: Cluster
 ---
 apiVersion: gateway.networking.k8s.io/v1
 kind: GatewayClass
@@ -26,11 +20,11 @@ metadata:
     argocd.argoproj.io/sync-wave: "-1"
 spec:
   controllerName: gateway.envoyproxy.io/gatewayclass-controller
-  parametersRef:
-    group: gateway.envoyproxy.io
-    kind: EnvoyProxy
-    name: non-prod-proxy-config
-    namespace: envoy-gateway-system
+#  parametersRef:
+#    group: gateway.envoyproxy.io
+#    kind: EnvoyProxy
+#    name: non-prod-proxy-config
+#    namespace: envoy-gateway-system
 
 ---
 # gateway.yaml
