@@ -43,4 +43,4 @@ metadata:
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
   ipAddressPools:
-  - first-pool
+  - non-prod-first-pool
