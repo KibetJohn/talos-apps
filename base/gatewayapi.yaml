@@ -35,6 +35,7 @@ spec:
     targetRevision: v1.9.1
     helm:
       releaseName: envoy-gateway
+      skipCrds: true
       valuesObject:
         config:
           envoyGateway:
