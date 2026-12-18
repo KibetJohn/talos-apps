@@ -24,7 +24,7 @@ spec:
     group: gateway.envoyproxy.io
     kind: EnvoyProxy
     name: non-prod-proxy-config
-    namespace: default
+    namespace: envoy-gateway-system
 
 ---
 # gateway.yaml
