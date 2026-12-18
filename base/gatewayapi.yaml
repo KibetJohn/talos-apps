@@ -7,7 +7,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "-3"
 spec:
-  project: gateway-infra
+  project: default
   source:
     repoURL: https://github.com/kubernetes-sigs/gateway-api
     path: config/crd/standard
@@ -28,7 +28,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "-2"
 spec:
-  project: gateway-infra
+  project: default
   source:
     repoURL: oci://docker.io/envoyproxy
     chart: gateway-helm
