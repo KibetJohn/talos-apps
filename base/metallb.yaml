@@ -11,6 +11,18 @@ spec:
     repoURL: https://metallb.github.io/metallb
     targetRevision: 0.16.2
     chart: metallb
+    helm:
+      valuesObject:
+        frrk8s:
+          enabled: false
+        speaker:
+          enabled: true
+          tolerateMaster: true
+          ignoreExcludeLB: true
+          tolerations:
+            - key: node-role.kubernetes.io/control-plane
+              operator: Exists
+              effect: NoSchedule
   destination:
     server: https://kubernetes.default.svc
     namespace: metallb-system
