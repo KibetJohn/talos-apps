@@ -17,7 +17,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "0"
 spec:
-  gatewayClassName: envoy
+  gatewayClassName: non-prod-envoy
   listeners:
     - name: http
       protocol: HTTP
@@ -33,7 +33,7 @@ metadata:
   namespace: argocd
 spec:
   parentRefs:
-    - name: main-gateway
+    - name: non-prod-main-gateway
       namespace: default
   hostnames:
     - "argocd.example.com"
