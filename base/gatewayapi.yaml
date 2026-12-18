@@ -37,6 +37,11 @@ spec:
       releaseName: envoy-gateway
       skipCrds: true
       valuesObject:
+        crds:
+          enabled: false
+          gatewayAPI:
+            safeUpgradePolicy:
+              enabled: false
         config:
           envoyGateway:
             logging:
