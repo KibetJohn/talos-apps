@@ -3,20 +3,13 @@ kind: AppProject
 metadata:
   name: gateway-infra
   namespace: argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: "-4"
 spec:
   sourceRepos:
-    - https://github.com/your-org/platform-config
-    - https://github.com/kubernetes-sigs/gateway-api
-    - oci://docker.io/envoyproxy
+    - '*'
   destinations:
     - namespace: '*'
-      server: https://kubernetes.default.svc
-    - namespace: gateway-system
-      server: https://kubernetes.default.svc
-    - namespace: envoy-gateway-system
-      server: https://kubernetes.default.svc
-    - namespace: cert-manager
-      server: https://kubernetes.default.svc
   clusterResourceWhitelist:
     - group: '*'
       kind: '*'
