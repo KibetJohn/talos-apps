@@ -6,5 +6,6 @@ resources:
   - ../base/appproject.yaml
   - ../base/cert-manager.yaml
   - ../base/gatewayapi.yaml
+  - ../base/gateway-resources.yaml
 #  - ../../../base/rook-ceph.yaml
 #  - ../../../base/longhorn.yaml
