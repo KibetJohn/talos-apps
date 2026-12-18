@@ -13,7 +13,7 @@ apiVersion: gateway.networking.k8s.io/v1
 kind: Gateway
 metadata:
   name: main-gateway
-  namespace: gateway-system
+  namespace: default
   annotations:
     argocd.argoproj.io/sync-wave: "0"
 spec:
@@ -34,7 +34,7 @@ metadata:
 spec:
   parentRefs:
     - name: main-gateway
-      namespace: gateway-system
+      namespace: default
   hostnames:
     - "argocd.example.com"
   rules:
