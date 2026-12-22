@@ -8,5 +8,6 @@ resources:
   - ../base/gatewayapi.yaml
   - ../base/gateway-resources.yaml
   - ../base/metallb.yaml
+  - ../base/rancher-ui.yaml
 #  - ../../../base/rook-ceph.yaml
 #  - ../../../base/longhorn.yaml
