@@ -29,7 +29,7 @@ spec:
             spec:
               parentRefs:
                 - name: non-prod-main-gateway
-                  namespace: envoy-gateway-system
+                  namespace: default
                   sectionName: http
               hostnames:
                 - rancher.example.com
