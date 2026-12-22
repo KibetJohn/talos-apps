@@ -28,7 +28,7 @@ spec:
               namespace: cattle-system
             spec:
               parentRefs:
-                - name: main-gateway
+                - name: non-prod-main-gateway
                   namespace: envoy-gateway-system
                   sectionName: http
               hostnames:
