@@ -30,7 +30,7 @@ spec:
               parentRefs:
                 - name: non-prod-main-gateway
                   namespace: default
-                  sectionName: http
+                  sectionName: https
               hostnames:
                 - rancher.example.com
               rules:
@@ -48,7 +48,7 @@ spec:
                             value: "443"
                   backendRefs:
                     - name: rancher
-                      port: 443
+                      port: 80
   destination:
     server: https://kubernetes.default.svc
     namespace: cattle-system
