@@ -47,6 +47,13 @@ spec:
     - name: https
       protocol: HTTPS
       port: 443
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - group: ""
+            kind: Secret
+            name: tls-rancher
+            namespace: cattle-system
       allowedRoutes:
         namespaces:
           from: All
