@@ -14,7 +14,7 @@ spec:
     helm:
       releaseName: rancher
       valuesObject:
-        hostname: example.com
+        hostname: rancher.example.com
         bootstrapPassword: "WToLfgAoXMYAfY#$pPzRUYUfmwwoWEhwp3"
         replicas: 1
         tls: external
